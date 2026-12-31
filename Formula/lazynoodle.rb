@@ -1,30 +1,30 @@
 class Lazynoodle < Formula
   desc "Terminal dashboard for Noodle coding agents"
   homepage "https://github.com/Jet-SI/lazynoodle"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Jet-SI/lazynoodle/releases/download/v#{version}/lazynoodle_v#{version}_darwin_arm64.tar.gz"
-      sha256 "c25ac5c8d8a66d462cbd2ee8241b52227948ab831bb094fa602d9722f1716ab1"
+      sha256 "ba5bed0aa8d9707846eb5815e6c6588c9e8c233a547592c963ec0f0f96af0041"
     end
 
     on_intel do
       url "https://github.com/Jet-SI/lazynoodle/releases/download/v#{version}/lazynoodle_v#{version}_darwin_amd64.tar.gz"
-      sha256 "a836305b7ac8f65d6237b45601aa5e82d54f8addce0a17d26a7fa9301aeca4fc"
+      sha256 "bd53ca0ab0485c91aa1123c216a26052b27513bdda56c98b73ef489e54d6d34a"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Jet-SI/lazynoodle/releases/download/v#{version}/lazynoodle_v#{version}_linux_arm64.tar.gz"
-      sha256 "86e1ab78612153504389d61856c9412e6536997424bcac623fc74391d964dead"
+      sha256 "c5d71b87b5c2fadc739d6f519478f3d432ceea2afd410f588c431921459b3f34"
     end
 
     on_intel do
       url "https://github.com/Jet-SI/lazynoodle/releases/download/v#{version}/lazynoodle_v#{version}_linux_amd64.tar.gz"
-      sha256 "1b014c23f01bfb15a7b4835bc21cbbf0e1c58ca1a7185deb69a2641c8cfb0e83"
+      sha256 "0f761508937fc24aa8a6cb28da8e5f9e5918eaa6c6d711f461150fa45fb6000a"
     end
   end
 
